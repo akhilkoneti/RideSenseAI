@@ -1,0 +1,6 @@
+{
+  "name":"ridesense-ai-frontend","version":"1.0.0","private":true,"type":"module",
+  "scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview"},
+  "dependencies":{"@react-three/drei":"^9.105.6","@react-three/fiber":"^8.16.8","framer-motion":"^11.0.0","lucide-react":"^0.468.0","react":"^18.3.1","react-dom":"^18.3.1","recharts":"^2.12.7","three":"^0.164.1"},
+  "devDependencies":{"@vitejs/plugin-react":"^4.3.1","vite":"^5.4.8"}
+}

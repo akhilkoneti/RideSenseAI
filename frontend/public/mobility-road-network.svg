@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 420" fill="none">
+ <defs><linearGradient id="road" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8ddca"/><stop offset="1" stop-color="#d9eee2"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+ <g opacity=".7" stroke="url(#road)" stroke-width="38" stroke-linecap="round"><path d="M520 -60 820 490"/><path d="M1010 -60 790 490"/><path d="M1180 -40 1450 300"/><path d="M650 150 1540 150"/></g>
+ <g stroke="#f8fffb" stroke-width="3" stroke-dasharray="18 20" opacity=".9"><path d="M520 -60 820 490"/><path d="M1010 -60 790 490"/><path d="M1180 -40 1450 300"/><path d="M650 150 1540 150"/></g>
+ <g stroke="#8ac9a8" stroke-width="4" opacity=".7"><path d="M610 0 720 100 880 70 990 170 1120 120 1290 220"/><path d="M780 0 900 80 1030 40 1170 100 1370 20"/></g>
+ <g fill="#159b70" filter="url(#glow)"><circle cx="720" cy="100" r="7"/><circle cx="990" cy="170" r="7"/><circle cx="1120" cy="120" r="7"/><circle cx="1290" cy="220" r="7"/></g>
+ <g transform="translate(850 125) rotate(25)"><rect x="-42" y="-18" width="84" height="36" rx="17" fill="#3e9c7b"/><rect x="-19" y="-14" width="39" height="27" rx="10" fill="#d9f2e5"/><circle cx="-25" cy="18" r="6" fill="#244c3d"/><circle cx="25" cy="18" r="6" fill="#244c3d"/></g>
+ <g transform="translate(1190 78) rotate(-22)"><rect x="-40" y="-17" width="80" height="34" rx="16" fill="#4b9e7e"/><rect x="-17" y="-13" width="36" height="25" rx="9" fill="#e4f5eb"/><circle cx="-24" cy="17" r="6" fill="#244c3d"/><circle cx="24" cy="17" r="6" fill="#244c3d"/></g>
+ <g stroke="#78b99a" stroke-width="3" opacity=".8"><circle cx="1060" cy="40" r="13"/><path d="M1060 53v28"/><path d="M1060 32v8m-8-4h16"/></g>
+</svg>
